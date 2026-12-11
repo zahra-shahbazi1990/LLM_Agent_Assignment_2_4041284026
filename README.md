@@ -96,6 +96,3 @@ python main.py --input examples/inputs/01_arad.json --output output_demo.json --
 ```bash
 python -m unittest discover -s tests -v
 ```
-
-## نکته حریم خصوصی
-برای آزمایش فقط از نام و مشخصات ساختگی استفاده کنید. نام خانوادگی، آدرس، شماره تماس، نام مدرسه یا اطلاعات حساس کودک را وارد نکنید.
